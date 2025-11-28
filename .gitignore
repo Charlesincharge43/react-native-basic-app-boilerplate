@@ -137,3 +137,8 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# macOS
+# .DS_Store files are created by Finder to store folder view metadata
+.DS_Store
+**/.DS_Store
